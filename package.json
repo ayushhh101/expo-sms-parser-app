@@ -1,0 +1,27 @@
+{
+  "name": "expo-sms-parser-app",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "prebuild": "expo prebuild",
+    "dev-client": "expo start --dev-client",
+    "ios": "expo run:ios"
+  },
+  "dependencies": {
+    "@react-navigation/native": "^6.1.6",
+    "@react-navigation/native-stack": "^6.9.12",
+    "expo": "^50.0.0",
+    "expo-secure-store": "~12.0.0",
+    "expo-sqlite": "~11.0.0",
+    "react": "18.2.0",
+    "react-native": "0.73.6",
+    "react-native-paper": "^5.10.0",
+    "react-native-sms-listener": "^0.0.1",
+    "react-native-sms-retriever": "^1.0.5",
+    "expo-status-bar": "~1.11.1"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0"
+  }
+}
